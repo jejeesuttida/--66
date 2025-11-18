@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อาหารท้องถิ่นไทย</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand text-primary-mint" href="#hero-section"><i class="fas fa-leaf me-2"></i> อาหารไทย 6 ภาค</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero-section">หน้าหลัก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#food-tabs">อาหารประจำภาค</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recommended-section">เมนูแนะนำ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero-section" class="hero-section d-flex align-items-center justify-content-center text-center">
+        <div class="overlay"></div>
+        <div class="container position-relative text-white">
+            <h1 class="display-3 fw-bold">รสชาติไทย...จากเหนือจรดใต้</h1>
+            <p class="lead">สำรวจอาหารท้องถิ่นอันเป็นเอกลักษณ์ของแต่ละภูมิภาค</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="food-tabs" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-5 text-primary-mint">🍲 เมนูเด่นตามภูมิภาค</h2>
+                
+                <ul class="nav nav-pills mb-4 justify-content-center" id="foodTab" role="tablist">
+                    <li class="nav-item" role="presentation"><button class="nav-link active" id="north-tab" data-bs-toggle="tab" data-bs-target="#tab-north" type="button" role="tab">เหนือ</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="northeast-tab" data-bs-toggle="tab" data-bs-target="#tab-northeast" type="button" role="tab">อีสาน</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="central-tab" data-bs-toggle="tab" data-bs-target="#tab-central" type="button" role="tab">กลาง</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="west-tab" data-bs-toggle="tab" data-bs-target="#tab-west" type="button" role="tab">ตะวันตก</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="east-tab" data-bs-toggle="tab" data-bs-target="#tab-east" type="button" role="tab">ตะวันออก</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="south-tab" data-bs-toggle="tab" data-bs-target="#tab-south" type="button" role="tab">ใต้</button></li>
+                </ul>
+
+                <div class="tab-content content-box p-4 p-lg-5" id="foodTabContent">
+                    
+                    <div class="tab-pane fade show active" id="tab-north" role="tabpanel" aria-labelledby="north-tab">
+                        <div class="row content-flex align-items-center">
+                            <div class="col-md-6 mb-4 mb-md-0">
+                                <h3 class="text-primary-yellow">ข้าวซอย (Khao Soi)</h3>
+                                <p class="lead small text-muted">เมนูที่โดดเด่นด้วยรสชาติกะทิหอมเครื่องเทศและความเผ็ดร้อน</p>
+                                <p><strong>รายละเอียด:</strong> เป็นอาหารพื้นเมืองทางภาคเหนือที่ได้รับอิทธิพลมาจากชาวจีนฮ่อ ประกอบด้วยเส้นบะหมี่ในน้ำแกงกะทิรสจัดจ้าน เคียงด้วยไก่หรือเนื้อ และโรยหน้าด้วยเส้นบะหมี่ทอดกรอบ</p>
+                                <a href="north-khao-soi.html" class="btn btn-primary-yellow mt-3"><i class="fas fa-utensils me-2"></i> ดูรายละเอียดเพิ่มเติม</a>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <img src="https://static.cdntap.com/tap-assets-prod/wp-content/uploads/sites/25/2022/01/Khao-Soi-lead.jpg" class="img-fluid rounded-3 shadow-sm" alt="ข้าวซอย">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab-northeast" role="tabpanel" aria-labelledby="northeast-tab">
+                        <div class="row content-flex align-items-center">
+                            <div class="col-md-6 mb-4 mb-md-0">
+                                <h3 class="text-primary-yellow">ส้มตำ (Som Tum)</h3>
+                                <p class="lead small text-muted">เมนูที่ครบเครื่องเรื่องรสชาติ เปรี้ยว เผ็ด เค็ม หวาน ลงตัว</p>
+                                <p><strong>รายละเอียด:</strong> อาหารยอดนิยมที่มีรสชาติเปรี้ยว เผ็ด เค็ม หวาน ครบรส โดยนำมะละกอดิบมาตำรวมกับพริก กระเทียม มะเขือเทศ ถั่วฝักยาว และปรุงรสด้วยน้ำปลา น้ำมะนาว น้ำตาลปี๊บ</p>
+                                <a href="northeast-som-tum.html" class="btn btn-primary-yellow mt-3"><i class="fas fa-utensils me-2"></i> ดูรายละเอียดเพิ่มเติม</a>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <img src="https://www.unileverfoodsolutions.co.th/th/chef-inspiration/simple-tips-for-great-flavour/somtum-green-papaya-salad-recipes/jcr:content/parsys/content-aside-footer/tipsandadvice_953595_984236123/image.img.jpg/1695118740332.jpg" class="img-fluid rounded-3 shadow-sm" alt="ส้มตำ">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab-central" role="tabpanel" aria-labelledby="central-tab">
+                         <div class="row content-flex align-items-center">
+                            <div class="col-md-6 mb-4 mb-md-0">
+                                <h3>แกงเขียวหวาน (Green Curry)</h3>
+                                <p><strong>รายละเอียด:</strong> แกงกะทิที่มีสีเขียวจากพริกเขียวและใบโหระพา มีรสชาติกลมกล่อม หอมเครื่องเทศ มักใส่เนื้อสัตว์ ไก่ หรือปลา และผักต่างๆ เช่น มะเขือเปราะ</p>
+                                <a href="central-green-curry.html" class="btn btn-primary-yellow mt-3"><i class="fas fa-utensils me-2"></i> ดูรายละเอียดเพิ่มเติม</a>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <img src="https://s359.kapook.com/pagebuilder/9f824e56-6919-46c9-910b-d962b508260e.jpg" class="img-fluid rounded-3 shadow-sm" alt="แกงเขียวหวาน">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="tab-west" role="tabpanel" aria-labelledby="west-tab">
+                         <div class="row content-flex align-items-center">
+                            <div class="col-md-6 mb-4 mb-md-0">
+                                <h3>แกงป่าปลาคัง (Pla Kang Jungle Curry)</h3>
+                                <p><strong>รายละเอียด:</strong> เป็นแกงที่รสชาติจัดจ้าน เผ็ดร้อน โดยไม่ใส่กะทิ และใช้ปลาคังเป็นส่วนประกอบหลัก เหมาะสำหรับคนที่ชอบรสเผ็ดจัดจ้าน</p>
+                                <a href="west-jungle-curry.html" class="btn btn-primary-yellow mt-3"><i class="fas fa-utensils me-2"></i> ดูรายละเอียดเพิ่มเติม</a>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <img src="https://img.kapook.com/u/2018/surauch/cooking/co1/pa4.jpg" class="img-fluid rounded-3 shadow-sm" alt="แกงป่าปลาคัง">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="tab-east" role="tabpanel" aria-labelledby="east-tab">
+                         <div class="row content-flex align-items-center">
+                            <div class="col-md-6 mb-4 mb-md-0">
+                                <h3>ข้าวคลุกพริกเกลือ (Chanthaburi Chili Salt Rice)</h3>
+                                <p><strong>รายละเอียด:</strong> อาหารโดดเด่นของจันทบุรี โดยนำข้าวสวยมาคลุกกับน้ำพริกเกลือ (พริกขี้หนู กระเทียม เกลือ น้ำตาล) และเครื่องทะเลต่างๆ</p>
+                                <a href="east-chili-salt-rice.html" class="btn btn-primary-yellow mt-3"><i class="fas fa-utensils me-2"></i> ดูรายละเอียดเพิ่มเติม</a>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <img src="https://s359.kapook.com/pagebuilder/cb3fae1f-bab8-4a3a-9094-76f5ac24e323.jpg" class="img-fluid rounded-3 shadow-sm" alt="ข้าวคลุกพริกเกลือ">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="tab-south" role="tabpanel" aria-labelledby="south-tab">
+                         <div class="row content-flex align-items-center">
+                            <div class="col-md-6 mb-4 mb-md-0">
+                                <h3>แกงเหลืองปลากะพง (Yellow Curry)</h3>
+                                <p><strong>รายละเอียด:</strong> แกงที่มีรสชาติเปรี้ยวเผ็ดจัดจ้านเป็นเอกลักษณ์ ใช้พริกแกงเหลืองเป็นส่วนผสมหลัก มักใส่ปลากะพงและหน่อไม้ดอง หรือยอดมะพร้าว</p>
+                                <a href="south-yellow-curry.html" class="btn btn-primary-yellow mt-3"><i class="fas fa-utensils me-2"></i> ดูรายละเอียดเพิ่มเติม</a>
+                            </div>
+                            <div class="col-md-6 text-center">
+                                <img src="https://assets.unileversolutions.com/recipes-v2/168397.jpg" class="img-fluid rounded-3 shadow-sm" alt="แกงเหลือง">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="recommended-section" class="py-5 bg-light-mint">
+            <div class="container">
+                <h2 class="text-center mb-5 text-primary-mint">⭐️ เมนูแนะนำยอดนิยม</h2>
+                
+                <div class="row content-flex justify-content-center mb-5">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card glass-card h-100 shadow-sm">
+                            <img src="https://www.zolitic.com/media/65794978496a6f314c434979496a6f7a4d6a6b334d5377694d7949364d6977694d43493665794978496a6f314c434979496a6f7a4d6a6b334d5377694d7949364d6e3073496a55694f6a45794f444239.jpg" class="card-img-top" alt="ไส้อั่ว">
+                            <div class="card-body text-center">
+                                <span class="badge bg-primary-mint text-dark mb-2">ภาคเหนือ</span>
+                                <h5 class="card-title text-primary-yellow">ไส้อั่ว</h5>
+                                <p class="card-text small">ไส้กรอกหมูรสชาติเผ็ดร้อน หอมกลิ่นสมุนไพร</p>
+                                <a href="north-sa-oua.html" class="btn btn-primary-yellow mt-2 btn-sm">รายละเอียด <i class="fas fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card glass-card h-100 shadow-sm">
+                            <img src="https://cdn-cms.cpbrandsite.com/web/recipe/e0de7xjshvfytkpdbe5djiajahz5kwms6kifnaur.png" class="card-img-top" alt="ลาบ">
+                            <div class="card-body text-center">
+                                <span class="badge bg-primary-mint text-dark mb-2">ภาคอีสาน</span>
+                                <h5 class="card-title text-primary-yellow">ลาบ</h5>
+                                <p class="card-text small">เนื้อสัตว์สับคลุกเคล้าด้วยข้าวคั่ว พริกป่น รสแซ่บ</p>
+                                <a href="northeast-larb.html" class="btn btn-primary-yellow mt-2 btn-sm">รายละเอียด <i class="fas fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card glass-card h-100 shadow-sm">
+                            <img src="https://www.matichon.co.th/weekly/wp-content/uploads/2022/02/%E0%B8%AD%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B8%95%E0%B8%A2%E0%B9%8C%E0%B8%A5%E0%B8%B0%E0%B8%A1%E0%B8%B7%E0%B9%89%E0%B8%AD-2167-%E0%B8%9B%E0%B8%81.jpg" class="card-img-top" alt="คั่วกลิ้ง">
+                            <div class="card-body text-center">
+                                <span class="badge bg-primary-mint text-dark mb-2">ภาคใต้</span>
+                                <h5 class="card-title text-primary-yellow">คั่วกลิ้ง</h5>
+                                <p class="card-text small">เนื้อสัตว์ผัดแห้งกับพริกแกงเผ็ดใต้ หอมขมิ้น</p>
+                                <a href="south-kua-kling.html" class="btn btn-primary-yellow mt-2 btn-sm">รายละเอียด <i class="fas fa-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-5">
+
+                <h3 class="text-center my-4 text-primary-mint"><i class="fas fa-star me-2"></i> เมนูเด็ดที่ต้องลอง</h3>
+
+                <div class="row content-flex justify-content-center">
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="card content-box h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img src="https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2023/04/24/5608757681874e1ea5df1aa41d5b2e3d_How_To_Make_Tom_Yam_Kung_The_Epitome_Of_Delicious_And_Nutritious_Thai_Cuisine3.jpg" class="img-fluid rounded-start object-fit-cover h-100" alt="ต้มยำกุ้ง">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <span class="badge bg-dark-theme text-yellow-link mb-1">ภาคกลาง</span>
+                                        <h5 class="card-title text-primary-mint">ต้มยำกุ้ง</h5>
+                                        <p class="card-text small">ซุปที่มีรสชาติเปรี้ยว เผ็ดร้อน เป็นที่รู้จักไปทั่วโลก</p>
+                                        <a href="central-tomyum.html" class="btn btn-sm btn-outline-secondary">ดูเมนูเต็ม</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="card content-box h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img src="https://s359.kapook.com/pagebuilder/7a59fa1c-e197-4866-8251-1af695d2b0d6.jpg" class="img-fluid rounded-start object-fit-cover h-100" alt="ปลาแรดทอดกระเทียม">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <span class="badge bg-dark-theme text-yellow-link mb-1">ภาคตะวันตก</span>
+                                        <h5 class="card-title text-primary-mint">ปลาแรดทอดกระเทียม</h5>
+                                        <p class="card-text small">เมนูเด่นจากแม่น้ำสะแกกรัง เนื้อแน่น กรอบนอก นุ่มใน</p>
+                                        <a href="west-plarad.html" class="btn btn-sm btn-outline-secondary">ดูเมนูเต็ม</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6 col-md-6 mb-4">
+                        <div class="card content-box h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img src="https://aowtakiabseafood.com/delivery/wp-content/uploads/2019/05/crab-egg.jpg" class="img-fluid rounded-start object-fit-cover h-100" alt="น้ำพริกไข่ปู">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body">
+                                        <span class="badge bg-dark-theme text-yellow-link mb-1">ภาคตะวันออก</span>
+                                        <h5 class="card-title text-primary-mint">น้ำพริกไข่ปู</h5>
+                                        <p class="card-text small">รสชาติเข้มข้น หอมมันไข่ปู ทานคู่กับผักสด</p>
+                                        <a href="east-namphrik.html" class="btn btn-sm btn-outline-secondary">ดูเมนูเต็ม</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer mt-auto py-4 bg-dark-theme">
+        <div class="container text-center">
+            <span class="text-yellow-link">เว็บไซต์เพื่อการศึกษาและแนะนำอาหารไทย | Food Culture Project</span>
+            <div class="mt-3">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

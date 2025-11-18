@@ -1,0 +1,248 @@
+/* style.css */
+
+/* --- 1. Global & Font Settings --- */
+:root {
+    /* ธีมสีหลัก */
+    --primary-mint: #50c878; /* เขียวมิ้นต์ */
+    --primary-yellow: #ffcc00; /* เหลือง */
+    --dark-theme: #212529; /* สีเข้มสำหรับ Footer (#343a40 ตามโครงสร้างเดิม) */
+    --light-mint: #e8f9ed; /* พื้นหลังสีอ่อนมากสำหรับ section */
+    --text-color-dark: #343a40;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    padding-top: 70px; /* ชดเชยสำหรับ Navbar fixed-top */
+    background-color: #f8f9fa; 
+    color: var(--text-color-dark);
+}
+
+/* ตั้งค่าสำหรับ Smooth Scroll และการชดเชยตำแหน่งสำหรับ Navbar */
+section[id], header[id] {
+    scroll-margin-top: 70px; 
+}
+
+/* --- 2. Navbar Styling (Glass Effect) --- */
+#main-nav {
+    background-color: rgba(255, 255, 255, 0.5); /* พื้นหลังโปร่งใสเล็กน้อย */
+    /* Backdrop Filter สำหรับ Glass Effect */
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ปรับสี Navbar Link ให้เข้ากับธีม */
+#main-nav .navbar-nav .nav-link {
+    color: var(--text-color-dark);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+#main-nav .navbar-nav .nav-link:hover,
+#main-nav .navbar-nav .nav-link.active {
+    color: var(--primary-mint);
+}
+
+.navbar-brand.text-primary-mint {
+    color: var(--primary-mint) !important;
+    font-weight: 700;
+}
+
+/* --- 3. Hero Section --- */
+.hero-section {
+    position: relative;
+    height: 400px; 
+    background: url('https://natthinee9.wordpress.com/wp-content/uploads/2022/12/cropped-e0b8ade0b8ad.jpg') center/cover no-repeat; /* เปลี่ยนรูปภาพ hero-bg.jpg */
+}
+
+.hero-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Overlay สีดำโปร่งแสง */
+    z-index: 1;
+}
+
+.hero-section h1, .hero-section p {
+    z-index: 2; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+/* --- 4. Custom Layout Classes --- */
+
+/* .content-box (พื้นขาว, border-radius, box-shadow) */
+.content-box {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e9ecef;
+}
+
+/* .content-flex (จัด layout แบบ flexbox) */
+.content-flex {
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: stretch; /* ให้ Card สูงเท่ากัน */
+    gap: 15px 0; 
+}
+
+/* --- 5. Tab & Card Styling --- */
+
+/* Tab Styling */
+.nav-pills .nav-link {
+    color: var(--text-color-dark);
+    background-color: #e9ecef;
+    margin: 0 5px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+.nav-pills .nav-link.active,
+.nav-pills .nav-link:hover {
+    background-color: var(--primary-mint);
+    color: #ffffff;
+}
+
+/* Card Styling: Glass Effect */
+.glass-card {
+    background-color: rgba(255, 255, 255, 0.3); 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.glass-card .card-img-top {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* --- 6. Button & Theme Colors --- */
+
+/* Primary Button (Yellow) */
+.btn-primary-yellow {
+    background-color: var(--primary-yellow);
+    color: var(--text-color-dark);
+    border-color: var(--primary-yellow);
+    font-weight: 600;
+}
+
+.btn-primary-yellow:hover {
+    background-color: #ffda47; 
+    border-color: #ffda47;
+    color: var(--text-color-dark);
+}
+
+/* Dark Button (For Detail Page) */
+.btn-dark-theme {
+    background-color: var(--dark-theme);
+    color: #ffffff;
+    border-color: var(--dark-theme);
+}
+.btn-dark-theme:hover {
+    background-color: var(--primary-mint);
+    border-color: var(--primary-mint);
+    color: var(--text-color-dark);
+}
+
+/* --- 7. Footer Styling --- */
+
+.bg-light-mint {
+    background-color: var(--light-mint) !important;
+}
+
+.footer.bg-dark-theme {
+    background-color: var(--dark-theme) !important; 
+    color: #ffffff;
+}
+
+.footer .text-yellow-link,
+.footer .social-icon {
+    color: var(--primary-yellow); /* #ffcc00 */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer .social-icon {
+    font-size: 1.5rem;
+    margin: 0 10px;
+}
+
+.footer .social-icon:hover {
+    color: var(--primary-mint);
+}
+
+/* Detail Page specific styling */
+.list-unstyled li {
+    margin-bottom: 8px;
+}
+.list-unstyled i {
+    font-size: 1.1em;
+}
+
+
+/* --- 8. Responsive (@media) --- */
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 60px;
+    }
+    
+    section[id], header[id] {
+        scroll-margin-top: 60px;
+    }
+    
+    .hero-section {
+        height: 300px;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    /* ให้ Tab หักบรรทัดและอยู่กึ่งกลาง */
+    .nav-pills {
+        flex-wrap: wrap; 
+    }
+    
+    .nav-pills .nav-item {
+        margin-bottom: 5px;
+    }
+
+    /* ปรับให้ส่วนเนื้อหาใน Tab เรียงเป็นแนวตั้ง */
+    .tab-pane .content-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    .tab-pane .content-flex .col-md-6 {
+        width: 100%;
+    }
+    .tab-pane .content-flex img {
+        margin-top: 15px;
+    }
+    /* เพิ่มใน style.css เพื่อจำกัดความสูงของรูปภาพหลักในหน้า Detail Pages */
+/* คลาสนี้จะกำหนดให้รูปภาพแรกในคอลัมน์ซ้ายของส่วนเนื้อหามีความสูงจำกัด */
+.content-box .col-lg-6 img:first-child {
+    max-height: 450px; /* จำกัดความสูงสูงสุดไว้ที่ 450px */
+    object-fit: cover; /* ทำให้รูปภาพตัดส่วนที่เกินออกไปแทนที่จะยืด */
+    width: 100%; /* ให้มีความกว้างเต็มคอลัมน์ */
+}
+
+/* เพื่อให้รูปภาพย่อยมีขนาดที่เหมาะสมและสม่ำเสมอ */
+.content-box .col-4 img {
+    height: 100px; /* กำหนดความสูงตายตัวสำหรับรูปภาพย่อย */
+    object-fit: cover;
+}
+}
